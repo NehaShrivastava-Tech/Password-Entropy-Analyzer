@@ -9,7 +9,7 @@
 ---
 
 ## 🧠 **Architectural Overview & Core Logic**
-Unlike rudimentary password checkers that rely on static, outdated check-box constraints (e.g., simply checking for a single capital letter), this application utilizes **Shannon Entropy principles** to mathematically determine the true algorithmic randomness of a string buffer.
+Unlike rudimentary password checkers that rely on static, outdated check-box constraints (e.g., simply checking for a single capital letter), this application utilizes **Password Entropy / Combinatorial Entropy** to mathematically determine the true algorithmic randomness of a string buffer.
 
 ### 1️⃣ Dynamic Character Pool Evaluation (R)
 The system processes the input string at runtime using optimized Regular Expressions ('RegEx') to calculate the size of the total symbol space pool ($R$):
@@ -62,9 +62,9 @@ To map the password against standard modern compute vulnerabilities, the tool de
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/password-entropy-analyzer.git]
+   git clone [https://github.com/NehaShrivastava-Tech/password-entropy-analyzer.git]
 
-2. **Navigat into the project directory**:
+2. **Navigate into the project directory**:
    ```bash
    cd password-entropy-analyzer
 
