@@ -27,7 +27,7 @@ Security score is computed in **bits** using the standard logarithmic entropy fo
 
 $$E = L \times \log_2(R)$$
 
-*Where $L$ is the password length and $R$ is the detected character pool size.*
+*Where **L** is the password length and **R** is the detected character pool size.*
 
 ### 3️⃣ Brute-Force Time Complexity Estimation
 To estimate resistance against offline attacks, the total search space ($R^L$) is divided by a baseline automated cluster running at **100 billion guesses per second**:
