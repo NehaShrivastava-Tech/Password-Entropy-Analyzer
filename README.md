@@ -6,7 +6,7 @@
 
 ## 🚀 Live Visual Demo
 
-<img width="449" height="328" alt="Password Entropy Analyzer" src="[https://github.com/user-attachments/assets/a14d936a-c621-475f-b50f-97fb4b2b16e0](https://github.com/user-attachments/assets/a14d936a-c621-475f-b50f-97fb4b2b16e0)" />
+<img width="449" height="328" alt="Password Entropy Analyzer" src="https://github.com/user-attachments/assets/a14d936a-c621-475f-b50f-97fb4b2b16e0" />
 
 ---
 
